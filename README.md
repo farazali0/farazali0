@@ -19,7 +19,7 @@ Here are some ideas to get you started:
 - 📚 University of Waterloo: BASc in Biomedical Engineering, Computing Option
 - 💼 Previously ML/SWE @ Deep Breathe, The Hospital for Sick Children, and Siemens Healthineers, among others
 - 💻 All of my personal projects are available in this repository
-- 🔁 New account! For my full GitHub history and past activity, see my previous account: [@farazali7](https://github.com/farazali7)
+- 🔁 For my full GitHub history and past activity, see my previous account: [@farazali7](https://github.com/farazali7)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
